@@ -6,14 +6,3 @@ scipy
 scikit-learn
 plotly
 xgboost
-
-
-# OPTIONAL - local use with Python 3.10-3.12 only (pip install -r requirements-extra.txt)
-# Quantum SVM (Qiskit simulator)
-qiskit>=1.0,<2.0
-qiskit-machine-learning>=0.7
-# LSTM / Attention-LSTM
-tensorflow>=2.13
-# Real D-Wave annealer for the QUBO step
-# dimod
-# dwave-system
