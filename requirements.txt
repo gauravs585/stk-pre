@@ -1,0 +1,19 @@
+streamlit>=1.35
+yfinance>=0.2.40
+pandas
+numpy
+scipy
+scikit-learn
+plotly
+xgboost
+
+# Optional: Quantum SVM (Qiskit simulator)
+qiskit>=1.0,<2.0
+qiskit-machine-learning>=0.7
+
+# Optional: LSTM / Attention-LSTM
+tensorflow>=2.13
+
+# Optional: real D-Wave quantum annealer for the QUBO step
+# dimod
+# dwave-system
